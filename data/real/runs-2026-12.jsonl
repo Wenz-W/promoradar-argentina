@@ -1,0 +1,1 @@
+{"error":"SEPA: Dados SEPA desatualizados: 2026-11-15; idade 16 dias (limite 3).","finished_at":"2026-12-01T02:26:05.261205+00:00","observations_count":0,"offers_count":0,"run_id":"83ad7c5a3c054bfba22c00e64503733f","source_status":{"sepa":"failed"},"started_at":"2026-12-01T02:26:05.197313+00:00","status":"failed"}
