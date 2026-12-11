@@ -27,3 +27,4 @@ ccb6317b0acf48608c4c0a3324ff5b5f,2026-12-08T18:41:06.352592+00:00,ok,0,0,
 b9858e9c092c4d34ae9a2ec119708129,2026-12-09T11:36:48.769001+00:00,ok,0,0,
 f5f8cde6fe4a4430a322a66eafa564c6,2026-12-10T03:15:05.652645+00:00,failed,0,0,SEPA: Dados SEPA desatualizados: 2026-12-06; idade 4 dias (limite 3).
 2384c5b597134730b24dffa499152282,2026-12-10T22:58:38.549528+00:00,failed,0,0,SEPA: Dados SEPA desatualizados: 2026-12-06; idade 4 dias (limite 3).
+653dab6c597c4dd798f8f9e5ee6505fa,2026-12-11T15:18:46.803399+00:00,failed,0,0,SEPA: Dados SEPA desatualizados: 2026-12-06; idade 5 dias (limite 3).
