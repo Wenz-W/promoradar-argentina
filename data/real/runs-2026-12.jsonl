@@ -25,3 +25,4 @@
 {"error":"","finished_at":"2026-12-17T13:20:09.120175+00:00","observations_count":0,"offers_count":0,"run_id":"3bc3d0e2297b48fa812edfcfbfaa7f24","source_status":{"sepa":"success"},"started_at":"2026-12-17T13:20:08.847202+00:00","status":"ok"}
 {"error":"","finished_at":"2026-12-17T22:12:42.822862+00:00","observations_count":0,"offers_count":0,"run_id":"9446d6ef0e76463d85bcd455ed998269","source_status":{"sepa":"success"},"started_at":"2026-12-17T22:12:42.537508+00:00","status":"ok"}
 {"error":"","finished_at":"2026-12-18T05:31:55.175710+00:00","observations_count":107,"offers_count":0,"run_id":"9a47926917ca4d02bd4ee3eda78db3b5","source_status":{"sepa":"success"},"started_at":"2026-12-18T05:31:54.756538+00:00","status":"ok"}
+{"error":"","finished_at":"2026-12-18T12:56:02.116376+00:00","observations_count":0,"offers_count":0,"run_id":"037a547061244e57b51ea98d26b8a08f","source_status":{"sepa":"success"},"started_at":"2026-12-18T12:56:01.751474+00:00","status":"ok"}
